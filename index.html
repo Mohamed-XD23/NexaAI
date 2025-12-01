@@ -31,33 +31,28 @@
             <div class="flex flex-row gap-2 justify-center items-center">
                 <!-- Company Logo -->
                 <span
-                    class="text-light text-4xl font-bold bg-primary px-2.5 py-1 rounded-xl shadow-primary shadow-xl">N</span>
+                    class="text-light text-2xl font-bold bg-primary px-2.5 py-1 rounded-xl shadow-primary shadow-xl">N</span>
                 <!-- Company Name -->
-                <h1 class=" text-2xl font-bold">NexaAI
-                    <span class="text-xl font-normal">Solutions</span>
+                <h1 class=" text-lg font-bold">NexaAI
+                    <span class="text-base font-normal">Solutions</span>
                 </h1>
             </div>
             <!-- Nav Bar Links -->
             <nav class="hidden md:flex items-center ">
-                <ul class="flex md:gap-0.5 lg:gap-4 font-bold gap-12 ">
-                    <li class="px-4"><a
-                            class="p-2 hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2"
+                <ul class="flex gap-2 sm:gap-4 md:gap-6 lg:gap-8 ">
+                    <li><a class="text-base hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2 py-2 px-4"
                             href="#home">Home</a>
                     </li>
-                    <li class="px-4"><a
-                            class="p-2 hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2"
+                    <li><a class="text-base hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2 py-2 px-4"
                             href="#features">Features</a></li>
-                    <li class="px-4"><a
-                            class="p-2 hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2"
+                    <li><a class="text-base hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2 py-2 px-4"
                             href="#about">About</a>
                     </li>
-                    <li class="px-4"><a
-                            class="p-2 hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2"
+                    <li><a class="text-base hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2 py-2 px-4"
                             href="#team">Our
                             Team</a>
                     </li>
-                    <li class="px-4"><a
-                            class="p-2 hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2"
+                    <li><a class="text-base hover:cursor-pointer hover:text-light hover:border-b-light/80 hover:border-b-2 py-2 px-4"
                             href="#testimonials">Testimonials</a></li>
                 </ul>
                 <button id="theme-toggle"
@@ -94,13 +89,13 @@
                 <div class="container mx-auto px-6 py-6 flex flex-col gap-6">
                     <a href="#features" class="text-lg font-medium hover:text-primary transition-colors">Features</a>
                     <a href="#about" class="text-lg font-medium hover:text-primary transition-colors">About</a>
-                    <a href="#team" class="text-lg font-medium hover:text-primary transition-colors">Our Team/a>
-                        <a href="#testimonials"
-                            class="text-lg font-medium hover:text-primary transition-colors">Testimonials</a>
-                        <button id="theme-toggle-mobile"
-                            class="flex items-center gap-3 text-lg font-medium hover:text-primary transition-colors">
-                            <span>Dark Mode</span>
-                        </button>
+                    <a href="#team" class="text-lg font-medium hover:text-primary transition-colors">Our Team</a>
+                    <a href="#testimonials"
+                        class="text-lg font-medium hover:text-primary transition-colors">Testimonials</a>
+                    <button id="theme-toggle-mobile"
+                        class="flex items-center gap-3 text-lg font-medium hover:text-primary transition-colors">
+                        <span>Dark Mode</span>
+                    </button>
                 </div>
             </div>
 
@@ -142,8 +137,6 @@
                                 stroke="currentColor" class="size-6">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
                             </svg>
-
-
                         </a>
                         <a href="#demo"
                             class="glass-dark flex justify-center items-center gap-1 text-dark px-10 py-4 rounded-full text-lg font-bold hover:shadow-lg hover:shadow-dark/30 transition-all transform hover:-translate-y-1">
@@ -749,8 +742,70 @@
 
     </main>
 
-    <footer>
-
+    <footer class="bg-dark text-light p-5">
+        <div class="max-w-main mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- info & Social media -->
+                <div class="flex flex-col justify-center items-start gap-6 p-10 ">
+                    <div class="flex flex-col justify-center items-start gap-2 ">
+                        <div class="flex flex-row gap-2 justify-start items-center">
+                            <!-- Company Logo -->
+                            <span class="text-light text-2xl font-bold bg-primary/20 px-2.5 py-1 rounded-xl">N</span>
+                            <!-- Company Name -->
+                            <h1 class=" text-base font-bold">NexaAI
+                                <span class="text-sm font-normal">Solutions</span>
+                            </h1>
+                        </div>
+                        <p class="text-xs text-light/80">Empowering modern businesses with smart, scalable, and secure
+                            artificial
+                            intelligence solutions.
+                        </p>
+                    </div>
+                    <!-- Social media -->
+                    <div class="flex gap-2">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Company -->
+                <div class="flex flex-col items-start gap-6 p-10 ">
+                    <h4 class="text-light text-base font-bold">Company</h4>
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">About</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Team</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Careers</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Contact</li>
+                    </ul>
+                </div>
+                <!-- Services -->
+                <div class="flex flex-col items-start gap-6 p-10 ">
+                    <h4 class="text-light text-base font-bold">Services</h4>
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">AI Chatbots</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">AI Development</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Analytics</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Automation</li>
+                    </ul>
+                </div>
+                <!-- Resources -->
+                <div class="flex flex-col items-start gap-6 p-10 ">
+                    <h4 class="text-light text-base font-bold">Resources</h4>
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Blog</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Case Studies</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Documentation</li>
+                        <li class="text-light/80 text-xs hover:cursor-pointer hover:text-light">Support</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="flex justify-between items-center p-6 border-t border-light/20 text-xs">
+                <div>&copy; 2025 NexaAI Solutions. All rights reserved.</div>
+                <div class="hover:cursor-pointer hover:text-light">Privacy Policy | Terms of Use</div>
+            </div>
+        </div>
     </footer>
 
     <!-- Add Swiper JS -->
